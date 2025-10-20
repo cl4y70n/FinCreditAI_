@@ -1,0 +1,14 @@
+python-telegram-bot==20.3
+google-generativeai
+python-dotenv
+pandas
+numpy
+langchain
+chromadb
+fpdf
+requests
+python-multipart
+openpyxl
+PyPDF2
+SQLAlchemy
+psycopg2-binary
